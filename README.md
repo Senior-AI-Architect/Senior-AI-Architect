@@ -1,16 +1,31 @@
-## Hi there 👋
+# ⚡ Senior AI Architect | Muhammad Arhaam Ali
 
-<!--
-**Senior-AI-Architect/Senior-AI-Architect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://img.shields.io/badge/Specialization-Agentic_AI_%26_NPUs-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Certification-Huawei_HCIA--AI-blue?style=for-the-badge" />
+</p>
 
-Here are some ideas to get you started:
+### 🤖 Core Expertise
+- **Agentic AI:** Building autonomous workflows using LangGraph and CrewAI.
+- **NPU Optimization:** Expert in Huawei Ascend CANN Stack and MindSpore framework.
+- **Neuro-RAG:** Developing advanced retrieval systems with Knowledge Graph integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🏆 Verified Authority
+- **Senior AI Architect** specializing in autonomous core systems.
+- **Huawei Certified** AI Specialist (HCIA-AI).
+- **Software Engineer** from Virtual University of Pakistan.
+
+---
+
+### 🧪 Featured Laboratory Projects
+- **Neuro-RAG 2.0:** Eliminating LLM hallucinations via graph-based verification.
+- **Auto-DevOps Swarm:** Self-healing cloud infrastructure managed by AI agents.
+
+---
+
+### 🌐 Connectivity
+- **Portfolio:** [www.arhaamali.com](https://www.arhaamali.com)
+- **LinkedIn:** [Muhammad Arhaam Ali](https://www.linkedin.com/in/muhammad-arhaam-ali-ai/)
+- **Upwork:** [Hire Me for AI Architecture](https://www.upwork.com/freelancers/~019777926e839e992b)
+
+> "Architecting systems that don't just predict—they execute."
