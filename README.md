@@ -26,6 +26,5 @@
 ### 🌐 Connectivity
 - **Portfolio:** [www.arhaamali.com](https://www.arhaamali.com)
 - **LinkedIn:** [Muhammad Arhaam Ali](https://www.linkedin.com/in/muhammad-arhaam-ali-ai/)
-- **Upwork:** [Hire Me for AI Architecture](https://www.upwork.com/freelancers/~019777926e839e992b)
 
 > "Architecting systems that don't just predict—they execute."
